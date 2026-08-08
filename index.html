@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Brazzell West Coast Trip — Sep 30 to Oct 10, 2026</title>
+<!--
+  ============================================================
+  TO SWAP IN A DIFFERENT PHOTO for any stop:
+  Each stop's <div class="art"> holds a <picture> pointing at two
+  files in the "images" folder — a WebP and a JPEG fallback:
+      images/<slug>.webp   images/<slug>.jpg
+  Replace both files, keep the names, and you are done. Sizing,
+  corners and cropping are handled by CSS.
+
+  Both files are 1600x900 (the hero is 2000x900). To regenerate
+  one from an original, with a centred 16:9 crop:
+      magick in.jpg -auto-orient -resize '1600x900^' -gravity center \
+             -extent 1600x900 -strip -quality 82 images/<slug>.webp
+
+  Photo credits and licenses: images/CREDITS.md
+  ============================================================
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EFF2EF;
+  --paper-2:#E3E9E5;
+  --ink:#13211E;
+  --ink-2:#4C5C58;
+  --rule:rgba(19,33,30,.16);
+  --redwood:#9C3D1C;
+  --pacific:#14626E;
+  --poppy:#A85D07;
+  --poppy-br:#E9A227;
+  --granite:#6B7F86;
+  --sky:#CBDBDE;
+
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Newsreader",Georgia,serif;
+  --mono:"DM Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:18px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+a{color:var(--poppy)}
+:focus-visible{outline:2px solid var(--poppy);outline-offset:3px;border-radius:2px}
+
+/* ---------- HERO ---------- */
+.hero{
+  min-height:100svh;display:flex;flex-direction:column;justify-content:center;
+  padding:clamp(24px,6vw,80px);position:relative;overflow:hidden;
+  background:
+    radial-gradient(110% 75% at 85% 5%,rgba(20,98,110,.16),transparent 62%),
+    radial-gradient(85% 65% at 0% 100%,rgba(156,61,28,.15),transparent 62%),
+    linear-gradient(rgba(239,242,239,.90),rgba(239,242,239,.94)),
+    url("images/hero.jpg") center/cover no-repeat,
+    var(--paper);
+}
+.hero > *{position:relative;z-index:2}
+.hero-art{
+  position:absolute;inset:auto 0 0 0;z-index:1;width:100%;height:38%;
+  opacity:.5;pointer-events:none
+}
+.eyebrow{
+  font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--poppy);margin:0 0 clamp(16px,3vw,28px)
+}
+.hero h1{
+  font-family:var(--display);font-weight:800;
+  font-size:clamp(46px,11.5vw,150px);line-height:.86;letter-spacing:-.03em;
+  margin:0;text-wrap:balance;
+}
+.hero h1 em{font-style:normal;color:var(--redwood);display:block}
+.hero p.lede{
+  font-size:clamp(18px,2.4vw,25px);font-weight:300;max-width:34ch;
+  margin:clamp(24px,4vw,36px) 0 0;color:var(--ink-2)
+}
+.stats{
+  display:flex;flex-wrap:wrap;gap:clamp(20px,5vw,56px);
+  margin-top:clamp(32px,6vw,56px);padding-top:clamp(20px,4vw,28px);
+  border-top:1px solid var(--rule)
+}
+.stat b{
+  display:block;font-family:var(--display);font-weight:700;
+  font-size:clamp(28px,5vw,46px);line-height:1;letter-spacing:-.02em
+}
+.stat span{
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--ink-2)
+}
+.scrollcue{
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:clamp(28px,5vw,44px);display:flex;align-items:center;gap:10px
+}
+.scrollcue i{
+  display:block;width:1px;height:34px;background:var(--ink-2);
+  animation:drop 2.2s ease-in-out infinite;transform-origin:top
+}
+@keyframes drop{0%,100%{transform:scaleY(.35);opacity:.4}50%{transform:scaleY(1);opacity:1}}
+
+/* ---------- COUNTDOWN ---------- */
+.countdown{
+  background:var(--ink);color:var(--paper);
+  padding:clamp(22px,4vw,30px) clamp(24px,6vw,80px);
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:clamp(10px,3vw,26px)
+}
+.countdown .num{
+  font-family:var(--display);font-weight:800;color:var(--poppy-br);
+  font-size:clamp(38px,8vw,64px);line-height:1;letter-spacing:-.03em
+}
+.countdown .txt{
+  font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase
+}
+
+/* ---------- ROUTE ---------- */
+.route{
+  position:relative;
+  padding:clamp(60px,10vw,120px) clamp(20px,6vw,80px) clamp(40px,8vw,90px);
+  max-width:1180px;margin:0 auto
+}
+.route::before{
+  content:"";position:absolute;top:0;bottom:0;left:calc(20px + 9px);
+  width:2px;background:linear-gradient(180deg,transparent,var(--rule) 6%,var(--rule) 94%,transparent)
+}
+@media(min-width:880px){.route::before{left:50%;transform:translateX(-1px)}}
+
+.stop{position:relative;padding-left:52px;margin-bottom:clamp(56px,9vw,110px)}
+@media(min-width:880px){
+  .stop{width:calc(50% - 56px);padding-left:0}
+  .stop:nth-child(even){margin-left:calc(50% + 56px)}
+}
+.stop .dot{
+  position:absolute;left:0;top:7px;width:20px;height:20px;border-radius:50%;
+  background:var(--paper);border:2px solid var(--redwood)
+}
+@media(min-width:880px){
+  .stop .dot{left:auto;right:-66px}
+  .stop:nth-child(even) .dot{right:auto;left:-66px}
+}
+
+/* illustration / photo slot */
+.art{
+  border-radius:6px;overflow:hidden;margin:0 0 20px;background:var(--sky);
+  aspect-ratio:16/9;border:1px solid var(--rule)
+}
+.art picture{display:block;width:100%;height:100%}
+.art svg,.art img{display:block;width:100%;height:100%;object-fit:cover}
+
+.marker{
+  font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--poppy);display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px
+}
+.marker .dates{color:var(--ink-2)}
+.stop h2{
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(30px,5.4vw,52px);line-height:1.02;letter-spacing:-.025em;
+  margin:0 0 14px;text-wrap:balance
+}
+.stop p{margin:0 0 18px;color:var(--ink-2);font-weight:300}
+.stop p strong{color:var(--ink);font-weight:400}
+
+.hits{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:9px}
+.hits li{
+  display:flex;gap:12px;align-items:flex-start;font-size:16.5px;
+  padding-bottom:9px;border-bottom:1px solid var(--rule)
+}
+.hits li span{
+  font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--granite);
+  padding-top:5px;flex:none;min-width:26px
+}
+
+.reveal{
+  background:none;border:1px solid var(--rule);color:var(--ink);
+  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  padding:9px 16px;border-radius:100px;cursor:pointer;transition:.2s
+}
+.reveal:hover{border-color:var(--redwood);color:var(--redwood)}
+.fact{
+  margin-top:14px;padding:16px 18px;border-left:2px solid var(--redwood);
+  background:rgba(156,61,28,.08);font-size:16.5px;font-weight:300;
+  display:none;border-radius:0 4px 4px 0
+}
+.fact.open{display:block}
+.fact b{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--redwood);display:block;margin-bottom:6px;font-weight:500}
+
+/* ---------- PANELS ---------- */
+.panel{padding:clamp(56px,9vw,110px) clamp(20px,6vw,80px)}
+.panel-inner{max-width:1180px;margin:0 auto}
+.rules{background:var(--paper-2);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.panel h2{
+  font-family:var(--display);font-weight:700;
+  font-size:clamp(28px,5vw,48px);line-height:1.04;letter-spacing:-.025em;margin:0 0 12px
+}
+.panel .sub{color:var(--ink-2);font-weight:300;max-width:52ch;margin:0 0 clamp(28px,5vw,44px)}
+.grid{display:grid;gap:clamp(18px,3vw,26px);grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{border:1px solid var(--rule);padding:22px;border-radius:4px;background:var(--paper)}
+.card h3{
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--poppy);margin:0 0 12px;font-weight:500
+}
+.card p{margin:0;font-size:16.5px;font-weight:300;color:var(--ink-2)}
+.card p + p{margin-top:9px}
+
+.beds{width:100%;border-collapse:collapse;font-size:16px}
+.beds td{padding:12px 0;border-bottom:1px solid var(--rule);vertical-align:top;color:var(--ink-2);font-weight:300}
+.beds td:first-child{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--granite);
+  white-space:nowrap;padding-right:20px;width:1%
+}
+.beds td b{color:var(--ink);font-weight:400}
+
+footer{
+  padding:clamp(56px,9vw,110px) clamp(20px,6vw,80px);text-align:center;
+  border-top:1px solid var(--rule);background:var(--ink);color:var(--paper)
+}
+footer .big{
+  font-family:var(--display);font-weight:800;color:var(--poppy-br);
+  font-size:clamp(32px,7vw,80px);line-height:.95;letter-spacing:-.03em;margin:0 0 16px
+}
+footer p{color:var(--sky);font-weight:300;margin:0}
+footer .credits{
+  font-family:var(--mono);font-size:11px;line-height:1.7;letter-spacing:.02em;
+  opacity:.5;margin:clamp(28px,5vw,44px) auto 0;max-width:64ch
+}
+footer .credits a{color:inherit}
+
+/* ---------- MOTION ---------- */
+.anim{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.anim.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .anim{opacity:1;transform:none;transition:none}
+  .scrollcue i{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="hero-art" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 300 L0 180 Q150 120 300 165 T600 150 T900 175 T1200 140 L1200 300 Z" fill="#14626E" opacity=".16"/>
+    <path d="M0 300 L0 225 Q200 185 400 215 T800 205 T1200 220 L1200 300 Z" fill="#9C3D1C" opacity=".13"/>
+    <path d="M0 300 L0 262 Q300 240 600 258 T1200 250 L1200 300 Z" fill="#13211E" opacity=".10"/>
+  </svg>
+  <p class="eyebrow">September 30 – October 10, 2026</p>
+  <h1>Eleven days<br>on the<br><em>West Coast</em></h1>
+  <p class="lede">San Francisco to Portland the long way — through granite, giant trees, and about four hundred miles of coastline.</p>
+  <div class="stats">
+    <div class="stat"><b>11</b><span>Days</span></div>
+    <div class="stat"><b>~1,400</b><span>Miles</span></div>
+    <div class="stat"><b>7</b><span>Of us</span></div>
+    <div class="stat"><b>2</b><span>States</span></div>
+    <div class="stat"><b>1</b><span>Minivan</span></div>
+  </div>
+  <p class="scrollcue"><i></i> Scroll for the route</p>
+</header>
+
+<div class="countdown">
+  <span class="num" id="days">—</span>
+  <span class="txt">days until we fly out of Charlotte</span>
+</div>
+
+<main class="route">
+
+  <!-- 01 SAN FRANCISCO -->
+  <section class="stop anim">
+    <span class="dot"></span>
+    <div class="art">
+      <picture>
+        <source srcset="images/san-francisco.webp" type="image/webp">
+        <img src="images/san-francisco.jpg" alt="Alcatraz Island in San Francisco Bay, with a tour ferry passing in front of the cellhouse"
+             width="1600" height="900" decoding="async" fetchpriority="high">
+      </picture>
+    </div>
+    <p class="marker"><span>Stop 01 · Mile 0</span><span class="dates">Sep 30 – Oct 3</span></p>
+    <h2>San Francisco</h2>
+    <p>Three nights at Fisherman's Wharf, close enough to walk to almost everything. <strong>The sea lions are two blocks away.</strong> Bring a jacket — it's colder here in October than you think, and the wind off the bay doesn't care what the thermometer says.</p>
+    <ul class="hits">
+      <li><span>01</span>Alcatraz — the 8:40 ferry, then the cellhouse audio tour</li>
+      <li><span>02</span>Walking out to the middle of the Golden Gate Bridge</li>
+      <li><span>03</span>Riding the Powell-Hyde cable car down the hills</li>
+      <li><span>04</span>An afternoon in San Rafael with family</li>
+    </ul>
+    <button class="reveal" type="button">Spot this →</button>
+    <div class="fact"><b>On the island</b>In 1962, three men escaped Alcatraz with a raft made of raincoats and dummy heads built from soap and real human hair from the barbershop. They were never found. You'll walk past the cell they crawled out of.</div>
+  </section>
+
+  <!-- 02 YOSEMITE -->
+  <section class="stop anim">
+    <span class="dot"></span>
+    <div class="art">
+      <picture>
+        <source srcset="images/yosemite.webp" type="image/webp">
+        <img src="images/yosemite.jpg" alt="Yosemite Valley from Tunnel View, with El Capitan on the left, Half Dome in the distance, and Bridalveil Fall spilling down the cliff on the right"
+             width="1600" height="900" decoding="async" loading="lazy">
+      </picture>
+    </div>
+    <p class="marker"><span>Stop 02 · Mile 165</span><span class="dates">Oct 3 – Oct 5</span></p>
+    <h2>Yosemite</h2>
+    <p>A house in the pines outside the park, and one enormous day inside it. <strong>We leave at 6:30 in the morning</strong> so we're in the valley before the crowds — and we stay until the sun goes down from three thousand feet up.</p>
+    <ul class="hits">
+      <li><span>01</span>Tunnel View — the whole valley in one look</li>
+      <li><span>02</span>Hiking the Mist Trail to Vernal Fall</li>
+      <li><span>03</span>Biking the flat twelve-mile valley loop</li>
+      <li><span>04</span>Sunset on Half Dome from Glacier Point</li>
+    </ul>
+    <button class="reveal" type="button">Spot this →</button>
+    <div class="fact"><b>Look up</b>El Capitan is a single piece of granite three thousand feet tall. Bring binoculars — there are almost always climbers on it, sleeping in hanging tents partway up. From the meadow they look like specks of dust.</div>
+  </section>
+
+  <!-- 03 REDWOODS -->
+  <section class="stop anim">
+    <span class="dot"></span>
+    <div class="art">
+      <picture>
+        <source srcset="images/redwoods.webp" type="image/webp">
+        <img src="images/redwoods.jpg" alt="A footpath winding between towering coast redwoods and sword ferns in Founders Grove, Humboldt Redwoods State Park"
+             width="1600" height="900" decoding="async" loading="lazy">
+      </picture>
+    </div>
+    <p class="marker"><span>Stop 03 · Mile 480</span><span class="dates">Oct 5 – Oct 7</span></p>
+    <h2>The Redwoods</h2>
+    <p>The longest drive of the trip ends among the tallest living things on earth. Two nights in a house on the water with a hot tub, <strong>which after six hours in the van is going to feel like a reward.</strong></p>
+    <ul class="hits">
+      <li><span>01</span>Avenue of the Giants in the late afternoon light</li>
+      <li><span>02</span>Fern Canyon — fifty-foot walls covered in ferns</li>
+      <li><span>03</span>Roosevelt elk grazing right by the road</li>
+      <li><span>04</span>Big Tree — fifteen hundred years old</li>
+    </ul>
+    <button class="reveal" type="button">Spot this →</button>
+    <div class="fact"><b>Jurassic Park was here</b>Fern Canyon was a filming location for <em>The Lost World</em>. The walls are covered in seven species of fern, some of them nearly unchanged for 325 million years. Wear shoes you don't mind soaking — you walk up the creek.</div>
+  </section>
+
+  <!-- 04 OREGON -->
+  <section class="stop anim">
+    <span class="dot"></span>
+    <div class="art">
+      <picture>
+        <source srcset="images/oregon-coast.webp" type="image/webp">
+        <img src="images/oregon-coast.jpg" alt="Natural Bridges at Samuel H. Boardman on the southern Oregon coast — rock arches spanning a turquoise cove ringed with spruce"
+             width="1600" height="900" decoding="async" loading="lazy">
+      </picture>
+    </div>
+    <p class="marker"><span>Stop 04 · Mile 570</span><span class="dates">Oct 7</span></p>
+    <h2>Into Oregon</h2>
+    <p>We cross the state line mid-morning and immediately hit the best twelve miles of coastline in the country. <strong>Sea stacks, arches, and cliffs the whole way.</strong> We sleep in Bandon, right on the beach loop.</p>
+    <ul class="hits">
+      <li><span>01</span>Natural Bridges — the photo everyone takes</li>
+      <li><span>02</span>Secret Beach, if we've got the legs for the trail</li>
+      <li><span>03</span>Face Rock at sunset</li>
+      <li><span>04</span>Cheese curds straight off the line at Face Rock Creamery</li>
+    </ul>
+    <button class="reveal" type="button">Spot this →</button>
+    <div class="fact"><b>The whole coast is yours</b>In 1967 Oregon passed a law making every inch of its beach public, forever. There's no such thing as a private beach in this state — which is why we can wander onto any of them.</div>
+  </section>
+
+  <!-- 05 DUNES -->
+  <section class="stop anim">
+    <span class="dot"></span>
+    <div class="art">
+      <picture>
+        <source srcset="images/dunes-thors-well.webp" type="image/webp">
+        <img src="images/dunes-thors-well.jpg" alt="Thor's Well at Cape Perpetua, seawater draining into the dark opening in the basalt shelf as a wave breaks over it"
+             width="1600" height="900" decoding="async" loading="lazy">
+      </picture>
+    </div>
+    <p class="marker"><span>Stop 05 · Mile 690</span><span class="dates">Oct 8</span></p>
+    <h2>Dunes &amp; Thor's Well</h2>
+    <p>Sand mountains in the morning, and in the afternoon a hole in the rocks that swallows the ocean. <strong>We're renting sandboards.</strong> Night in Newport, three hundred feet from the beach.</p>
+    <ul class="hits">
+      <li><span>01</span>Sandboarding the Oregon Dunes at Florence</li>
+      <li><span>02</span>Thor's Well at high tide — from a safe distance</li>
+      <li><span>03</span>Spouting Horn and the Cape Perpetua overlook</li>
+      <li><span>04</span>Dinner on the bayfront</li>
+    </ul>
+    <button class="reveal" type="button">Spot this →</button>
+    <div class="fact"><b>Why it drains</b>Thor's Well is a collapsed sea cave. Waves pour in through an opening below the waterline, fill the chamber, and blast back out — so it looks bottomless. It isn't. It's about twenty feet deep. Still: we watch from up the rocks.</div>
+  </section>
+
+  <!-- 06 CANNON BEACH -->
+  <section class="stop anim">
+    <span class="dot"></span>
+    <div class="art">
+      <picture>
+        <source srcset="images/cannon-beach.webp" type="image/webp">
+        <img src="images/cannon-beach.jpg" alt="Haystack Rock and the Needles rising off the wide sand at Cannon Beach, with driftwood scattered in the foreground"
+             width="1600" height="900" decoding="async" loading="lazy">
+      </picture>
+    </div>
+    <p class="marker"><span>Stop 06 · Mile 810</span><span class="dates">Oct 9</span></p>
+    <h2>Tillamook &amp; Cannon Beach</h2>
+    <p>Ice cream at the creamery, then the most famous beach in Oregon. <strong>Our last night is right on the sand</strong> — and the hotel builds us a bonfire.</p>
+    <ul class="hits">
+      <li><span>01</span>The Tillamook Creamery tour, and the ice cream counter</li>
+      <li><span>02</span>Tide pools at Haystack Rock — starfish and anemones</li>
+      <li><span>03</span>Puffins, if the season's still with us</li>
+      <li><span>04</span>A fire on the beach after dark</li>
+    </ul>
+    <button class="reveal" type="button">Spot this →</button>
+    <div class="fact"><b>235 feet of rock</b>Haystack Rock is a protected marine garden — you can walk right up at low tide but not touch anything living. Tufted puffins nest on it in spring and summer. Low tide is when the whole thing comes alive.</div>
+  </section>
+
+  <!-- 07 GORGE -->
+  <section class="stop anim">
+    <span class="dot"></span>
+    <div class="art">
+      <picture>
+        <source srcset="images/columbia-gorge.webp" type="image/webp">
+        <img src="images/columbia-gorge.jpg" alt="Multnomah Falls dropping past the arched Benson Bridge through mossy basalt cliffs in the Columbia River Gorge"
+             width="1600" height="900" decoding="async" loading="lazy">
+      </picture>
+    </div>
+    <p class="marker"><span>Stop 07 · Mile 900</span><span class="dates">Oct 10</span></p>
+    <h2>The Gorge, then home</h2>
+    <p>One last big morning before a late flight. Waterfalls, one enormous bookstore, and doughnuts for the plane. <strong>We land in Charlotte at 5:37 Sunday morning</strong> — and nobody does anything that day.</p>
+    <ul class="hits">
+      <li><span>01</span>Multnomah Falls — 620 feet, right off the highway</li>
+      <li><span>02</span>Vista House at Crown Point</li>
+      <li><span>03</span>Powell's — a bookstore that fills a whole city block</li>
+      <li><span>04</span>Portland doughnuts, boxed for the flight</li>
+    </ul>
+    <button class="reveal" type="button">Spot this →</button>
+    <div class="fact"><b>Ice age leftovers</b>The Columbia River Gorge was carved by floods at the end of the last ice age — walls of water hundreds of feet high moving at highway speed. The waterfalls pour off cliffs those floods cut. Early October is when the color starts turning.</div>
+  </section>
+
+</main>
+
+<section class="panel rules">
+  <div class="panel-inner">
+    <h2 class="anim">Two rules, and they're not negotiable</h2>
+    <p class="sub anim">Seven people, one minivan, no checked bags. The math only works if everybody holds the line.</p>
+    <div class="grid">
+      <div class="card anim">
+        <h3>Rule one · The bag</h3>
+        <p>One soft duffel each, carry-on size, plus a backpack. No hard rollers — they will not fit.</p>
+        <p>Pack about six days of clothes. We do laundry halfway, at the redwoods house.</p>
+      </div>
+      <div class="card anim">
+        <h3>Rule two · Layers</h3>
+        <p>Yosemite is 40° at breakfast and 75° at lunch. Glacier Point after dark is genuinely cold.</p>
+        <p>Everyone needs a rain shell and a warm layer. The coast is windy every single day.</p>
+      </div>
+      <div class="card anim">
+        <h3>Don't forget</h3>
+        <p>Water shoes for Fern Canyon. Binoculars for climbers, elk, and puffins.</p>
+        <p>Chargers, headphones, and downloads for the two long driving days.</p>
+      </div>
+      <div class="card anim">
+        <h3>The red-eye</h3>
+        <p>We fly home overnight and land before sunrise. Neck pillow, hoodie, whatever helps you sleep sitting up.</p>
+        <p>Sunday is a write-off. That's on purpose.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-inner">
+    <h2 class="anim">Where we're sleeping</h2>
+    <p class="sub anim">Every night is booked.</p>
+    <table class="beds anim">
+      <tr><td>Sep 30 – Oct 3</td><td><b>San Francisco</b> — Riu Plaza Fisherman's Wharf, two rooms, walk to the ferry</td></tr>
+      <tr><td>Oct 3 – Oct 5</td><td><b>Groveland, CA</b> — a house in the pines outside Yosemite, on a lake with a golf course</td></tr>
+      <tr><td>Oct 5 – Oct 7</td><td><b>Trinidad, CA</b> — coastal house with ocean views and a hot tub</td></tr>
+      <tr><td>Oct 7</td><td><b>Bandon, OR</b> — Sunset Oceanfront, on the beach loop by Face Rock</td></tr>
+      <tr><td>Oct 8</td><td><b>Newport, OR</b> — Comfort Inn, three hundred feet from Nye Beach</td></tr>
+      <tr><td>Oct 9</td><td><b>Cannon Beach, OR</b> — Surfsand Resort, on the sand by Haystack Rock</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <p class="big anim">See you<br>on the road</p>
+  <p class="anim">Charlotte → San Francisco, 1:11pm, Wednesday September 30.</p>
+  <p class="credits anim">Photographs by Daniel L. Lu, Williamgayde, Daderot, regstrat, Joe Mabel, King of Hearts and icetsarina via <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> and CC0.</p>
+</footer>
+
+<script>
+(function(){
+  var target = new Date("2026-09-30T13:11:00-04:00");
+  var el = document.getElementById("days");
+  var d = Math.ceil((target - new Date()) / 86400000);
+  el.textContent = d > 0 ? d : 0;
+  if (d <= 0) { el.nextElementSibling.textContent = "we're on our way"; }
+
+  document.querySelectorAll(".reveal").forEach(function(btn){
+    var fact = btn.nextElementSibling;
+    btn.setAttribute("aria-expanded","false");
+    btn.addEventListener("click", function(){
+      var open = fact.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "Close ×" : "Spot this →";
+    });
+  });
+
+  if ("IntersectionObserver" in window &&
+      !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    document.querySelectorAll(".anim").forEach(function(n){ io.observe(n); });
+  } else {
+    document.querySelectorAll(".anim").forEach(function(n){ n.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
